@@ -1,0 +1,23 @@
+# Build outputs
+PC/target/
+PC/QDisplay.exe
+PC/qdisplay-host.exe
+PC/qdisplay-tray.exe
+Android/app/build/
+Android/build/
+Android/.gradle/
+Android/.cxx/
+Android/QDisplay-debug.apk
+
+# Local toolchains / downloaded dependencies (see README for setup)
+PC/tools/
+
+# Machine-specific Android SDK location
+Android/local.properties
+
+# Generated portable distribution (built from source, not tracked)
+QDisplay-Release/
+
+# Misc
+*.log
+*.tmp

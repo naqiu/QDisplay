@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QDisplay</string>
+    <string name="subtitle">Your PC screen, on this device</string>
+    <string name="host_hint">PC IP address (Wi-Fi)</string>
+    <string name="port_hint">Port</string>
+    <string name="pin_hint">PIN (optional)</string>
+    <string name="connect_wifi">Connect over Wi-Fi</string>
+    <string name="connect_usb">Connect over USB</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="input_touch">Input: Touch</string>
+    <string name="input_mouse">Input: Mouse</string>
+    <string name="status_ready">Start QDisplay Host on your PC, then connect.</string>
+    <string name="usb_hint">USB mode: run the PC host with --usb (or run-usb.bat) and connect the USB cable.</string>
+    <string name="panel">Connection settings</string>
+    <string name="close_panel">Close settings</string>
+    <string name="resume_display">Back to display</string>
+    <string name="stats_on">Stats: On</string>
+    <string name="stats_off">Stats: Off</string>
+    <string name="mouse_mode">Input mode</string>
+    <string name="orient_auto">Screen: Auto</string>
+    <string name="orient_landscape">Screen: Landscape</string>
+    <string name="orient_portrait">Screen: Portrait</string>
+    <string name="stats_placeholder">--</string>
+</resources>

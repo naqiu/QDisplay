@@ -1,0 +1,5 @@
+target/
+tools/mingw64/
+tools/ffmpeg/
+qdisplay-host.exe
+*.log
