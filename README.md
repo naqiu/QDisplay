@@ -123,4 +123,3 @@ Rebuild the release folder by copying `PC\QDisplay.exe` into the `QDisplay-Relea
 | `Android\...\Discovery.java` | UDP broadcast search for the PC on the local network |
 | `Android\...\StreamClient.java` | Protocol v1, control channel, clock skew mapping |
 | `Android\...\VideoDecoder.java` | Async MediaCodec with 3-frame queue limit, latency stats |
-| `third_party\Virtual-Display-Driver\` | MIT driver source (reference/license) and upstream files |
