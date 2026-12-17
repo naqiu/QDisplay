@@ -85,6 +85,19 @@ QDisplay uses
 - Host log: `%APPDATA%\QDisplay\host.log`
 - Installer log: `%LOCALAPPDATA%\QDisplay\install-driver.log`
 
+## Third-party components
+
+- **Virtual Display Driver** (MIT): linked as a Git submodule under
+  `third_party\Virtual-Display-Driver` and mirrored as the signed release
+  binaries in `PC\assets\driver\` / `QDisplay-Release\Driver\`.
+  Clone with submodules if you want the driver source too:
+  ```powershell
+  git clone --recurse-submodules https://github.com/naqiu/QDisplay.git
+  ```
+- **FFmpeg** (GPL build from gyan.dev) — capture/encode pipeline.
+- **Android platform-tools / adb** (Apache-2.0) — USB reverse tunnel.
+- **nefcon** by nefarius (MIT) — driver installation helper.
+
 ## Building from source
 
 Requirements: Rust (GNU toolchain `stable-x86_64-pc-windows-gnu`, pinned in
@@ -123,3 +136,4 @@ Rebuild the release folder by copying `PC\QDisplay.exe` into the `QDisplay-Relea
 | `Android\...\Discovery.java` | UDP broadcast search for the PC on the local network |
 | `Android\...\StreamClient.java` | Protocol v1, control channel, clock skew mapping |
 | `Android\...\VideoDecoder.java` | Async MediaCodec with 3-frame queue limit, latency stats |
+| `third_party\Virtual-Display-Driver\` | Git submodule pointing to the upstream MIT driver repository (optional source reference) |
