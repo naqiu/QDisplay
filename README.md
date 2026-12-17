@@ -48,22 +48,23 @@ Back while the panel is open (or tapping outside the card) closes it back to
 the display. Multi-finger gestures such as pinch-to-zoom pass straight through
 to the PC.
 
-## Virtual display driver (legal, open source)
+## Virtual display driver (open source)
 
 QDisplay uses
 [VirtualDrivers/Virtual-Display-Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver)
-(MIT license), **not** the proprietary Parsec VDD.
+(MIT license).
 
 - The bundled `MttVDD.dll` / `MttVDD.cat` are the unmodified signed 26.12.3
   release (SignPath Foundation). `Driver\LICENSE.txt` is the project license.
 - `install-driver.ps1` imports the publisher certificate, installs the package
   with `nefconw`, creates `Root\MttVDD`, binds it to the device, writes
   `C:\VirtualDisplayDriver\vdd_settings.xml` (one monitor, portrait and
-  landscape modes for common tablets, D3D11 swap chain), and registers the
-  startup entry. It also removes an old Parsec VDD if present.
-- Unlike Parsec, the monitor is **persistent**: it is not destroyed when the
-  host exits, needs no keep-alive ping, and reconnect does not reshuffle the
-  desktop. That is why the old "display disappears" problem is gone.
+  landscape modes for common tablets, D3D11 swap chain) and adds the Windows
+  Firewall rules. **Start with Windows** stays off by default and is opt-in from
+  the QDisplay window.
+- The monitor is **persistent**: it is not destroyed when the host exits, needs
+  no keep-alive ping, and reconnect does not reshuffle the desktop, so the
+  display stays stable across reconnects.
 
 ## Performance notes
 
